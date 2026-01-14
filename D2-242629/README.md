@@ -63,7 +63,7 @@ PBS job scripts assume that all required matrices already exist.
 
 ---
 ### Compilation 
-For detailed debug, add the `--debug` flag.\
+For detailed debug (including perf analysis), add the `--debug` flag.\
 To enable color printing in the terminal, add the `-DUSE_COLOR` flag.
 
 #### MPI versions 
@@ -165,6 +165,7 @@ For each configuration:
 **Oussema Kasraoui**  
 University of Trento – *Intro to Parallel Computing (I2PP_D2)*  
 Academic Year **2025 / 2026**
+
 
 
 
